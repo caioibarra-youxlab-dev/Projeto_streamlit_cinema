@@ -1,0 +1,76 @@
+nome_filme,genero,ano_lancamento,duracao_min,nota_imdb,bilheteria_milhoes,orcamento_milhoes,pais,classificacao,plataforma
+Deadpool,Ação,2016,108,8.0,783,58,EUA,16,Disney+
+Harry Potter,Fantasia,2001,152,7.6,974,125,Reino Unido,10,HBO Max
+Star Wars,Ficção Científica,1977,121,8.6,775,11,EUA,10,Disney+
+Parasite,Drama,2019,132,8.6,258,11,Coreia do Sul,16,Netflix
+Inception,Ficção Científica,2010,148,8.8,836,160,EUA,12,Netflix
+Finding Nemo,Animação,2003,100,8.2,940,94,EUA,Livre,Disney+
+Black Panther,Ação,2018,134,7.3,1347,200,EUA,12,Disney+
+Forrest Gump,Drama,1994,142,8.8,678,55,EUA,12,Prime Video
+Shrek,Animação,2001,90,7.9,487,60,EUA,Livre,Prime Video
+Iron Man,Ação,2008,126,7.9,585,140,EUA,12,Disney+
+Spider-Man,Ação,2002,121,7.4,825,139,EUA,12,Disney+
+Avatar,Ficção Científica,2009,162,7.9,2923,237,EUA,12,Disney+
+The Matrix,Ficção Científica,1999,136,8.7,467,63,EUA,14,HBO Max
+Titanic,Drama,1997,195,7.9,2264,200,EUA,12,Disney+
+The Dark Knight,Ação,2008,152,9.0,1005,185,EUA,12,HBO Max
+Toy Story,Animação,1995,81,8.3,394,30,EUA,Livre,Disney+
+Gladiator,Ação,2000,155,8.5,460,103,EUA,16,Prime Video
+The Godfather,Drama,1972,175,9.2,250,6,EUA,18,Prime Video
+Fight Club,Drama,1999,139,8.8,101,63,EUA,18,Netflix
+Interstellar,Ficção Científica,2014,169,8.6,701,165,EUA,10,Prime Video
+Joker,Drama,2019,122,8.4,1074,55,EUA,16,HBO Max
+The Lion King,Animação,1994,88,8.5,968,45,EUA,Livre,Disney+
+The Avengers,Ação,2012,143,8.0,1518,220,EUA,12,Disney+
+Jurassic Park,Aventura,1993,127,8.2,1029,63,EUA,10,Netflix
+The Lord of the Rings,Fantasia,2001,178,8.8,871,93,Nova Zelândia,12,HBO Max
+Pulp Fiction,Crime,1994,154,8.9,213,8,EUA,18,Prime Video
+Whiplash,Drama,2014,106,8.5,49,3,EUA,16,Prime Video
+La La Land,Romance,2016,128,8.0,448,30,EUA,12,Netflix
+Django Unchained,Drama,2012,165,8.4,426,100,EUA,18,Netflix
+The Social Network,Drama,2010,120,7.7,224,40,EUA,12,Netflix
+Harry Potter e a Pedra Filosofal,Fantasia,2001,152,7.6,974,125,EUA,10,HBO Max
+O Senhor dos Anéis,Fantasia,2001,178,8.8,871,93,Nova Zelândia,12,Prime Video
+Avatar,Fantasia,2009,162,7.9,2923,237,EUA,12,Disney+
+Shrek,Animação,2001,90,7.9,487,60,EUA,Livre,Netflix
+Frozen,Animação,2013,102,7.4,1280,150,EUA,Livre,Disney+
+Toy Story,Animação,1995,81,8.3,394,30,EUA,Livre,Disney+
+Up: Altas Aventuras,Animação,2009,96,8.2,735,175,EUA,Livre,Disney+
+Procurando Nemo,Animação,2003,100,8.2,940,94,EUA,Livre,Disney+
+Zootopia,Animação,2016,108,8.0,1024,150,EUA,Livre,Disney+
+Moana,Animação,2016,107,7.6,643,150,EUA,Livre,Disney+
+Jurassic Park,Aventura,1993,127,8.2,1029,63,EUA,12,Netflix
+Piratas do Caribe,Aventura,2003,143,8.0,654,140,EUA,12,Disney+
+Indiana Jones,Aventura,1981,115,8.4,389,20,EUA,12,Paramount+
+O Rei Leão,Aventura,1994,88,8.5,968,45,EUA,Livre,Disney+
+Aladdin,Aventura,1992,90,8.0,504,28,EUA,Livre,Disney+
+O Poderoso Chefão,Crime,1972,175,9.2,250,6,EUA,18,Prime Video
+Pulp Fiction,Crime,1994,154,8.9,213,8,EUA,18,Prime Video
+Cidade de Deus,Crime,2002,130,8.6,30,3,Brasil,18,Netflix
+Os Bons Companheiros,Crime,1990,146,8.7,468,25,EUA,18,Prime Video
+Seven,Crime,1995,127,8.6,327,33,EUA,16,Netflix
+Titanic,Romance,1997,195,7.9,2264,200,EUA,12,Disney+
+Diário de uma Paixão,Romance,2004,123,7.8,117,29,EUA,12,Netflix
+La La Land,Romance,2016,128,8.0,446,30,EUA,12,Netflix
+Crepúsculo,Romance,2008,122,5.2,393,37,EUA,12,Netflix
+Orgulho e Preconceito,Romance,2005,129,7.8,121,28,Reino Unido,12,Prime Video
+As Branquelas,Comédia,2004,109,5.7,113,37,EUA,12,Netflix
+Gente Grande,Comédia,2010,102,6.0,271,80,EUA,12,Prime Video
+"Se Beber, Não Case",Comédia,2009,100,7.7,469,35,EUA,16,Netflix
+Click,Comédia,2006,107,6.4,240,82,EUA,10,Prime Video
+Todo Mundo em Pânico,Comédia,2000,88,6.2,278,19,EUA,16,Netflix
+Debi & Lóide,Comédia,1994,107,7.3,247,17,EUA,12,Prime Video
+Escola de Rock,Comédia,2003,109,7.2,131,35,EUA,Livre,HBO Max
+O Máskara,Comédia,1994,101,6.9,351,23,EUA,12,Netflix
+Ace Ventura,Comédia,1994,86,6.9,107,15,EUA,12,Prime Video
+Norbit,Comédia,2007,102,4.1,159,60,EUA,12,Netflix
+O Professor Aloprado,Comédia,1996,95,5.7,274,54,EUA,12,Prime Video
+Entrando Numa Fria,Comédia,2000,108,7.0,330,55,EUA,12,HBO Max
+As Patricinhas de Beverly Hills,Comédia,1995,97,6.9,56,12,EUA,Livre,Netflix
+Legalmente Loira,Comédia,2001,96,6.4,141,18,EUA,Livre,Prime Video
+Meninas Malvadas,Comédia,2004,97,7.1,130,17,EUA,12,Netflix
+Superbad,Comédia,2007,113,7.6,170,20,EUA,16,Netflix
+Projeto X,Comédia,2012,88,6.6,102,12,EUA,16,Prime Video
+Zoolander,Comédia,2001,89,6.5,60,28,EUA,12,Netflix
+Uma Noite no Museu,Comédia,2006,108,6.4,574,110,EUA,Livre,Disney+
+Jumanji: Bem-Vindo à Selva,Comédia,2017,119,6.9,962,90,EUA,12,Prime Video

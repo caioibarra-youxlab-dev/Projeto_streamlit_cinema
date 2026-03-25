@@ -1,0 +1,8 @@
+[theme]
+base="dark"
+
+primaryColor="#f10303"                 # vermelho destaque (botões)
+backgroundColor="#f1e4e4"              # fundo vermelho MUITO escuro
+secondaryBackgroundColor="#f50c0ccc"     # cards / sidebar (quase preto com vermelho)
+textColor="#000000"                    # texto claro
+font="sans serif"
